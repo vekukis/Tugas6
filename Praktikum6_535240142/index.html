@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeri Astronomi NASA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <video autoplay muted loop playsinline class="video-background">
+    <source src="SpaceVideo.mp4" type="video/mp4">
+  </video>
+
+  <div class="latar-belakang"></div>
+
+  <div class="lapisan-gelap"></div>
+
+  <div class="wadah-utama">
+    <header class="kepala-halaman">
+      <h1 class="judul-utama">🌌 Galeri Astronomi NASA</h1>
+      <p class="subjudul">Jelajahi Keindahan Alam Semesta</p>
+    </header>
+
+    <main class="konten-tengah">
+      <div class="kotak-form">
+        <p class="teks-instruksi">Masukkan Tanggal Lahir Anda</p>
+        <div class="grup-input">
+          <input type="date" id="tanggalLahir" class="input-tanggal" placeholder="Pilih Tanggal">
+          <button onclick="ambilFotoNasa()" class="tombol-lihat">
+            <span>🚀 Lihat Gambar</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="kotak-hasil" id="hasilFoto"></div>
+    </main>
+
+    <footer class="kaki-halaman">
+      <p>Data dari NASA Astronomy Picture of the Day (APOD)</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

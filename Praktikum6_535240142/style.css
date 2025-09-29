@@ -1,0 +1,234 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  min-height: 100vh;
+  color: #ffffff;
+  position: relative;
+  overflow-x: hidden;
+}
+
+.video-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -3;
+}
+
+.latar-belakang {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('Space.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  z-index: -4;
+}
+
+.lapisan-gelap {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(5, 10, 20, 0.65);
+  backdrop-filter: blur(5px);
+  z-index: -1;
+}
+
+.wadah-utama {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  position: relative;
+  z-index: 1;
+}
+
+.kepala-halaman {
+  text-align: center;
+  padding: 40px 20px 30px;
+}
+
+.judul-utama {
+  font-size: 3em;
+  margin-bottom: 15px;
+  color: #66fcf1;
+}
+
+.subjudul {
+  font-size: 1.3em;
+  color: #c5c6c7;
+}
+
+.konten-tengah {
+  margin-top: 30px;
+}
+
+.kotak-form {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 40px;
+  max-width: 550px;
+  margin: 0 auto 40px;
+  box-shadow: 0 5px 30px rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.teks-instruksi {
+  font-size: 1.2em;
+  margin-bottom: 20px;
+  color: #e0e0e0;
+  text-align: center;
+}
+
+.grup-input {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.input-tanggal {
+  padding: 15px 20px;
+  font-size: 1.1em;
+  border-radius: 12px;
+  border: 2px solid rgba(102, 252, 241, 0.3);
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  outline: none;
+}
+
+.input-tanggal:focus {
+  border-color: #66fcf1;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.input-tanggal::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+  cursor: pointer;
+}
+
+.tombol-lihat {
+  padding: 15px 30px;
+  font-size: 1.1em;
+  font-weight: 600;
+  border-radius: 12px;
+  border: none;
+  background: #45a29e;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.tombol-lihat:hover {
+  background: #66fcf1;
+  color: #0b0c10;
+}
+
+.kotak-hasil {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 5px 30px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+.kotak-hasil h2 {
+  color: #66fcf1;
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+.kotak-hasil p {
+  margin: 10px 0;
+  font-size: 1.1em;
+  line-height: 1.6;
+}
+
+.kotak-hasil strong {
+  color: #66fcf1;
+}
+
+.kotak-hasil img {
+  max-width: 70%;
+  height: auto;
+  display: block;
+  margin: 20px auto;
+  border-radius: 12px;
+  box-shadow: 0 5px 30px rgba(0, 0, 0, 0.5);
+}
+
+.kotak-hasil iframe {
+  width: 80%;
+  max-width: 800px;
+  height: 450px;
+  border-radius: 12px;
+  margin: 25px auto;
+  box-shadow: 0 5px 30px rgba(0, 0, 0, 0.5);
+  display: block;
+}
+
+.kotak-hasil h3 {
+  color: #66fcf1;
+  font-size: 1.5em;
+  margin: 30px 0 15px;
+}
+
+.penjelasan {
+  text-align: justify;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  border-radius: 12px;
+  border-left: 4px solid #66fcf1;
+  line-height: 1.8;
+}
+
+.pesan-error {
+  color: #ff6b6b;
+  background: rgba(255, 107, 107, 0.1);
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #ff6b6b;
+  text-align: center;
+}
+
+.kaki-halaman {
+  text-align: center;
+  padding: 40px 20px 20px;
+  color: #8892a6;
+}
+
+/* ===== RESPONSIVE ===== */
+/* Tablet */
+@media (max-width: 768px) {
+  .wadah-utama { padding: 15px; }
+  .judul-utama { font-size: 2em; }
+  .subjudul { font-size: 1.1em; }
+  .kotak-form { padding: 30px 25px; }
+  .kotak-hasil { padding: 30px 20px; }
+  .kotak-hasil iframe { height: 350px; }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .judul-utama { font-size: 1.8em; }
+  .kotak-form { padding: 25px 20px; }
+  .input-tanggal, .tombol-lihat { 
+    font-size: 1em; 
+    padding: 12px 16px; 
+  }
+  .kotak-hasil { padding: 25px 15px; }
+  .kotak-hasil h2 { font-size: 1.4em; }
+  .kotak-hasil iframe { height: 280px; }
+}
